@@ -210,15 +210,6 @@ The dashboard includes:
 * Build an interactive web dashboard using Streamlit.
 * Deploy the project online.
 
----
-
-## 📸 Dashboard Preview
-
-Add your Power BI dashboard screenshot here after completing the dashboard.
-
-```
-Images/dashboard.png
-```
 
 ---
 
